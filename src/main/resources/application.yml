@@ -1,0 +1,17 @@
+micronaut:
+  application:
+    name: musup-processor
+
+musup:
+  gcp-project-id: mas-home
+  firestore-database-id: mas-home
+  collection-name: whatsapp_messages
+  digest-window-hours: 24
+  openai-model: gpt-5-mini
+  openai-api-key: ${OPENAI_API_KEY}
+  telegram-bot-token: ${TELEGRAM_BOT_TOKEN}
+  telegram-chat-id: ${TELEGRAM_CHAT_ID}
+  chat-jids:
+    - "34672310487-1630596315@g.us"
+    - "120363421972197378@g.us"
+  chat-labels-csv: "34672310487-1630596315@g.us=Nerja deportes,120363421972197378@g.us=5D Padres"

@@ -1,0 +1,38 @@
+# OS
+Thumbs.db
+.DS_Store
+
+# Gradle
+.gradle/
+build/
+
+# Maven
+target/
+
+# IDE
+.idea/
+*.iml
+*.ipr
+*.iws
+.project
+.settings/
+.classpath
+.factorypath
+.vscode/
+out/
+
+# Micronaut
+.micronaut/
+
+# Kotlin
+.kotlin/
+
+# Secrets
+creds.txt
+*.pem
+*.key
+*.p12
+*.jks
+
+# Logs
+*.log
